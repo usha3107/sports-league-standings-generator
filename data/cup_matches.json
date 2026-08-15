@@ -1,0 +1,23 @@
+[
+  {
+    "date": "2023-05-10",
+    "homeTeam": "Lions",
+    "awayTeam": "Tigers",
+    "homeScore": 3,
+    "awayScore": 1
+  },
+  {
+    "date": "2023-05-10",
+    "homeTeam": "Eagles",
+    "awayTeam": "Bears",
+    "homeScore": 2,
+    "awayScore": 2
+  },
+  {
+    "date": "2023-05-11",
+    "homeTeam": "Sharks",
+    "awayTeam": "Wolves",
+    "homeScore": 0,
+    "awayScore": 4
+  }
+]
